@@ -14,7 +14,6 @@ const GITHUB_URL = "https://github.com/moablive/LifeBusinessSuit";
 const APPS: Array<{ id: string; nome: string; icone: string; prod?: string; repo?: string }> = [
     { id: "money", nome: "LBS_MoneyAPP", icone: "/lbs/money.png", prod: "https://money.astralwavelabel.com" },
     { id: "todo", nome: "LBS_TodoAPP", icone: "/lbs/todo.png", prod: "https://todo.astralwavelabel.com" },
-    { id: "notes", nome: "LBS_NotesAPP", icone: "/lbs/notes.png", prod: "https://notes.astralwavelabel.com" },
 ];
 
 const repoDe = (app: (typeof APPS)[number]) => `https://github.com/moablive/${app.repo ?? app.nome}`;

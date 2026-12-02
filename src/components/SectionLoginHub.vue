@@ -19,7 +19,6 @@ const FLUXO = [
 const APPS = [
     { nome: "LBS_MoneyAPP", icone: "/lbs/money.png" },
     { nome: "LBS_TodoAPP", icone: "/lbs/todo.png" },
-    { nome: "LBS_NotesAPP", icone: "/lbs/notes.png" },
     { nome: "OmegaShell", icone: "/omegashell/icone.png" },
 ];
 const STACK = [
