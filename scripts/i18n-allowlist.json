@@ -221,6 +221,8 @@
     "converter",
     "audio",
     "transcriber",
-    "app"
+    "app",
+    "Rust",
+    "axum"
   ]
 }

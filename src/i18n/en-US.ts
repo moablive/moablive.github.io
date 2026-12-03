@@ -216,10 +216,10 @@ export default {
     arqPortB2: "<i class='fas fa-check-circle text-brand me-2' aria-hidden='true'></i><strong>Token-driven theming:</strong> Tailwind CSS 4 with colors as custom properties, redefined under the <em>.dark</em> class — switching themes reloads no stylesheet at all.",
     arqPortB3: "<i class='fas fa-check-circle text-brand me-2' aria-hidden='true'></i><strong>i18n checked at build:</strong> a script compares PT and EN, flags orphan keys and literal text left in components; a failure stops the deploy before it publishes.",
     arqMoneyDesc:
-        "Personal finance PWA: a Vue SPA talking to an Express API, with a Telegram bot as a second way in.",
+        "Personal finance PWA: a Vue SPA talking to a Rust API, with a Telegram bot as a second way in.",
     arqMoneyB1: "<i class='fas fa-check-circle text-brand me-2' aria-hidden='true'></i><strong>Installable front-end:</strong> a PWA in Vue and TypeScript, built with Vite and styled with Tailwind — a dashboard meant for daily use on the phone.",
-    arqMoneyB2: "<i class='fas fa-check-circle text-brand me-2' aria-hidden='true'></i><strong>API and data:</strong> Express over PostgreSQL covering transactions, accounts, subscriptions, investments and loans.",
-    arqMoneyB3: "<i class='fas fa-check-circle text-brand me-2' aria-hidden='true'></i><strong>Telegram bot:</strong> quick entries by message, hitting the same API as the app; everything containerized with Docker.",
+    arqMoneyB2: "<i class='fas fa-check-circle text-brand me-2' aria-hidden='true'></i><strong>API and data:</strong> Rust API (axum + sqlx) over PostgreSQL covering transactions, accounts, subscriptions, investments and loans.",
+    arqMoneyB3: "<i class='fas fa-check-circle text-brand me-2' aria-hidden='true'></i><strong>Rust Telegram bot:</strong> quick entries by message, hitting the same API as the app; everything containerized with Docker.",
     arqAmbevDesc:
         "A .NET 8 sales system built on CQRS: writes and reads use different databases, kept in sync by Kafka events.",
     arqAmbevB1: "<i class='fas fa-check-circle text-brand me-2' aria-hidden='true'></i><strong>Clean Architecture and DDD:</strong> the domain is isolated from infrastructure, with business rules free of framework or database dependencies.",

@@ -216,10 +216,10 @@ export default {
     arqPortB2: "<i class='fas fa-check-circle text-brand me-2' aria-hidden='true'></i><strong>Tema por tokens:</strong> Tailwind CSS 4 com as cores em custom properties, redefinidas na classe <em>.dark</em> — trocar de tema não recarrega folha de estilo nenhuma.",
     arqPortB3: "<i class='fas fa-check-circle text-brand me-2' aria-hidden='true'></i><strong>i18n verificado no build:</strong> um script compara PT e EN, acusa chave órfã e texto literal esquecido no componente; erro derruba o deploy antes de publicar.",
     arqMoneyDesc:
-        "PWA de finanças pessoais: SPA em Vue conversando com uma API Express, com um bot de Telegram como segunda porta de entrada.",
+        "PWA de finanças pessoais: SPA em Vue conversando com uma API em Rust, com um bot de Telegram como segunda porta de entrada.",
     arqMoneyB1: "<i class='fas fa-check-circle text-brand me-2' aria-hidden='true'></i><strong>Front instalável:</strong> PWA em Vue e TypeScript, com Vite no build e Tailwind na interface — dashboard pensado para uso diário no celular.",
-    arqMoneyB2: "<i class='fas fa-check-circle text-brand me-2' aria-hidden='true'></i><strong>API e dados:</strong> Express sobre PostgreSQL cobrindo transações, contas, assinaturas, investimentos e empréstimos.",
-    arqMoneyB3: "<i class='fas fa-check-circle text-brand me-2' aria-hidden='true'></i><strong>Bot de Telegram:</strong> lançamentos rápidos por mensagem, batendo na mesma API do app; tudo containerizado com Docker.",
+    arqMoneyB2: "<i class='fas fa-check-circle text-brand me-2' aria-hidden='true'></i><strong>API e dados:</strong> API em Rust (axum + sqlx) sobre PostgreSQL cobrindo transações, contas, assinaturas, investimentos e empréstimos.",
+    arqMoneyB3: "<i class='fas fa-check-circle text-brand me-2' aria-hidden='true'></i><strong>Bot de Telegram em Rust:</strong> lançamentos rápidos por mensagem, batendo na mesma API do app; tudo containerizado com Docker.",
     arqAmbevDesc:
         "Sistema de vendas em .NET 8 com CQRS: a escrita e a leitura usam bancos diferentes, sincronizados por eventos no Kafka.",
     arqAmbevB1: "<i class='fas fa-check-circle text-brand me-2' aria-hidden='true'></i><strong>Clean Architecture e DDD:</strong> domínio isolado de infraestrutura, com as regras de negócio livres de dependência de framework ou banco.",
