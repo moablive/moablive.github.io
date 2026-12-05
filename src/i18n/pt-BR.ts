@@ -67,13 +67,13 @@ export default {
 
     // Sobre
     aboutExperience:
-        "Desde setembro de 2026 sou <strong>CTO da Sul Alimentos</strong>, casa de carnes onde estou construindo o sistema de <strong>controle de pedidos</strong> e de <strong>tráfego de rotas de entrega</strong>. O sistema nasce sobre projetos meus: o <strong>LoginHUB</strong> cuida do login e o <strong>Não Te Esquece</strong>, da LifeBusinessSuit (LBS), entra na parte financeira. Antes disso, foram dez anos como engenheiro de software em <strong>desenvolvimento e arquitetura de soluções escaláveis</strong>, aplicando <strong>SOLID</strong>, <strong>DDD</strong> e <strong>TDD</strong>.",
+        "Desde setembro de 2026 sou <strong>CTO da Sul Alimentos</strong>, casa de carnes onde estou construindo o sistema de <strong>controle de pedidos</strong> e de <strong>tráfego de rotas de entrega</strong>. O sistema nasce sobre projetos meus: o <strong>LoginHUB</strong> cuida do login e o <strong>Não Te Esquece</strong> entra na parte financeira. Antes disso, foram dez anos como engenheiro de software em <strong>desenvolvimento e arquitetura de soluções escaláveis</strong>, aplicando <strong>SOLID</strong>, <strong>DDD</strong> e <strong>TDD</strong>.",
 
     // Especialidades
     specTitle: "Especialidades",
-    specSubtitle: "As tecnologias que mais definem o meu trabalho — do sistema da Sul Alimentos à LifeBusinessSuit e aos legados que modernizei.",
+    specSubtitle: "As tecnologias que mais definem o meu trabalho — do sistema da Sul Alimentos ao Não Te Esquece e aos legados que modernizei.",
     specTs: "Minha linguagem do dia a dia, no front e no back: tipos de ponta a ponta do banco à tela.",
-    specNode: "APIs, bots e a LifeBusinessSuit inteira: LoginHUB e NaoTeEsquece.",
+    specNode: "APIs e bots dos meus próprios apps: LoginHUB, OmegaShell e o Não Te Esquece.",
     specDotnet: ".NET 8 e microsserviços: modernização de monolitos legados com Clean Architecture e DDD.",
     specPy: "IA aplicada à engenharia, análise de dados e automação do dia a dia.",
     specLinux: "Servidores Linux em produção: Docker, redes e a infraestrutura que hospeda tudo o que construo.",
@@ -309,7 +309,7 @@ export default {
     sulB1: "<i class='fas fa-check-circle text-primary me-2' aria-hidden='true'></i><strong>Controle de pedidos:</strong> o caminho do pedido, da entrada até a entrega, num sistema só.",
     sulB2: "<i class='fas fa-check-circle text-primary me-2' aria-hidden='true'></i><strong>Tráfego de rotas:</strong> organização e acompanhamento das rotas de entrega.",
     sulB3: "<i class='fas fa-check-circle text-primary me-2' aria-hidden='true'></i><strong>Login pelo LoginHUB:</strong> a identidade central multi-tenant que já desenvolvi (JWT + Magic Link) vira o login do sistema.",
-    sulB4: "<i class='fas fa-check-circle text-primary me-2' aria-hidden='true'></i><strong>Financeiro com o Não Te Esquece:</strong> o módulo Dinheiro do app, da LifeBusinessSuit, reaproveitado na parte financeira.",
+    sulB4: "<i class='fas fa-check-circle text-primary me-2' aria-hidden='true'></i><strong>Financeiro com o Não Te Esquece:</strong> o módulo Dinheiro do app, reaproveitado na parte financeira.",
     sulB5: "<i class='fas fa-check-circle text-primary me-2' aria-hidden='true'></i><strong>Liderança técnica:</strong> arquitetura, escolha de stack e padrões de engenharia da empresa.",
 
     // Modal GotoBiz
@@ -353,12 +353,12 @@ export default {
 
     // Rodapé / FAB
     footerRights: "Todos os direitos reservados.",
-        lbsFeatureTitle: "Destaque em Node.js",
-    lbsTitle: "LifeBusinessSuit",
-    lbsSubtitle: "A LBS é a suíte que concentra boa parte do know-how da minha empresa: produtividade e finanças num ecossistema só, em Node.js, TypeScript e Rust. O Não Te Esquece reúne tarefas, notas, e-mail e dinheiro num único PWA, instalável no celular e no computador, com assinatura por módulo e plano completo. Ele entra pelo LoginHUB, o login central (destaque logo abaixo).",
+        lbsFeatureTitle: "Destaque em produtividade e finanças",
+    lbsTitle: "Não Te Esquece",
+    lbsSubtitle: "Tarefas, notas, e-mail e dinheiro num único PWA, instalável no celular e no computador. Cada módulo pode ser assinado sozinho, ou todos juntos no plano completo, mais barato. Um bot de Telegram avisa na hora certa. Back-end e bot em Rust, front em Vue, e o acesso é pelo LoginHUB, o login central (destaque logo abaixo).",
     lbsPwaLabel: "Um único PWA com tudo",
-    lbsEnvLabel: "Ecossistema Node.js",
-    lbsBtnGithub: "Ver LifeBusinessSuit no GitHub",
+    lbsEnvLabel: "Rust + Vue",
+    lbsBtnGithub: "Ver Não Te Esquece no GitHub",
     lbsBtnGithubShort: "Repo",
     lbsBtnGithubTitle: "Repositório no GitHub",
     // OmegaShell (27/10/2026): destaque e card.
@@ -379,10 +379,10 @@ export default {
     omegaBtnGithub: "Ver OmegaShell no GitHub",
     omegaShotSessoes: "Tela de Sessões do OmegaShell: um bloco por servidor com as sessões de Claude, Gemini e terminal",
     omegaShotOptab: "Painel do Option+Tab com as abas e as ações do terminal",
-    // LoginHUB (27/10/2026): destaque próprio, fora da LBS.
+    // LoginHUB (27/10/2026): destaque próprio.
     lhFeatureTitle: "Destaque em identidade e segurança",
     lhTitle: "LoginHUB",
-    lhSubtitle: "O LoginHUB é o login central de tudo o que eu construo: um Identity Provider multi-tenant que autentica a suíte LBS, o OmegaShell e os sistemas dos clientes — cada app com os próprios usuários, níveis de acesso e 2FA, num lugar só.",
+    lhSubtitle: "O LoginHUB é o login central de tudo o que eu construo: um Identity Provider multi-tenant que autentica o Não Te Esquece, o OmegaShell e os sistemas dos clientes — cada app com os próprios usuários, níveis de acesso e 2FA, num lugar só.",
     lhF1: "Multi-tenant de verdade: o mesmo e-mail pode existir em apps diferentes, isolados.",
     lhF2: "Convite e redefinição por Magic Link de uso único, sem senha temporária.",
     lhF3: "2FA por TOTP (Google Authenticator, Authy, 1Password), com códigos de recuperação.",

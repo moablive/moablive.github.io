@@ -1,5 +1,5 @@
 <script setup lang="ts">
-const GITHUB_URL = "https://github.com/moablive/LifeBusinessSuit";
+const GITHUB_URL = "https://github.com/moablive/NaoTeEsquece";
 
 /** Os apps da suíte, com o nome padronizado do repositório (`LBS_*`).
     `prod` ausente = serviço sem frontend público, só o repositório.
@@ -33,7 +33,7 @@ const repoDe = (app: (typeof APPS)[number]) => `https://github.com/moablive/${ap
                     <h2 class="flex items-center gap-4 text-[clamp(1.75rem,4.5vw,2.75rem)] leading-tight font-extrabold tracking-[-0.03em]">
                         <!-- Brasão corporativo da suíte; o título ao lado já é o texto acessível. -->
                         <img
-                            src="/lbs/lbs.svg"
+                            src="/lbs/naoteesquece.png"
                             alt=""
                             class="h-[1.6em] w-[1.6em] shrink-0 rounded-[22%] shadow-lg ring-1 ring-white/30"
                             width="64"
@@ -54,7 +54,7 @@ const repoDe = (app: (typeof APPS)[number]) => `https://github.com/moablive/${ap
                     
                     <div class="mt-6 flex flex-wrap items-center gap-2">
                         <img src="https://skillicons.dev/icons?i=vue&theme=dark" alt="Vue" class="h-10" loading="lazy" title="Vue.js" />
-                        <img src="https://skillicons.dev/icons?i=nodejs&theme=dark" alt="Node.js" class="h-10" loading="lazy" title="Node.js" />
+                        <img src="https://skillicons.dev/icons?i=rust&theme=dark" alt="Rust" class="h-10" loading="lazy" title="Rust" />
                         <img src="https://skillicons.dev/icons?i=ts&theme=dark" alt="TypeScript" class="h-10" loading="lazy" title="TypeScript" />
                         <img src="https://skillicons.dev/icons?i=cloudflare&theme=dark" alt="Cloudflare" class="h-10" loading="lazy" title="Cloudflare" />
                         <img src="https://skillicons.dev/icons?i=docker&theme=dark" alt="Docker" class="h-10" loading="lazy" title="Docker" />

@@ -19,7 +19,7 @@ const pt = {
     arquivo: "Guilherme_Bonato_CV-BR.pdf",
     titulo: "CTO & Arquiteto de Soluções",
     resumo:
-        "CTO na <b>Sul Alimentos</b>, onde construo o sistema de controle de pedidos e de tráfego de rotas sobre a minha <b>LifeBusinessSuit</b> (LoginHUB + Não Te Esquece). 10 anos construindo sistemas que sobrevivem ao segundo ano em produção: back-end em <b>C# / .NET 8</b>, <b>Node.js</b>, <b>Go</b> e <b>Python</b>; front-end em <b>Vue</b>; <b>Clean Architecture, DDD, CQRS, SOLID</b>. Perfil híbrido raro, unindo <b>infraestrutura de redes e segurança da informação</b> ao desenvolvimento.",
+        "CTO na <b>Sul Alimentos</b>, onde construo o sistema de controle de pedidos e de tráfego de rotas sobre os meus próprios produtos (<b>LoginHUB</b> + <b>Não Te Esquece</b>). 10 anos construindo sistemas que sobrevivem ao segundo ano em produção: back-end em <b>C# / .NET 8</b>, <b>Node.js</b>, <b>Go</b> e <b>Python</b>; front-end em <b>Vue</b>; <b>Clean Architecture, DDD, CQRS, SOLID</b>. Perfil híbrido raro, unindo <b>infraestrutura de redes e segurança da informação</b> ao desenvolvimento.",
     local: "Porto Alegre / Canoas — RS, Brasil",
     rotulos: {
         stack: "Stack principal",
@@ -60,7 +60,7 @@ const pt = {
             itens: [
                 "<b>Controle de pedidos:</b> construo o sistema que leva o pedido da entrada até a entrega, num lugar só.",
                 "<b>Tráfego de rotas:</b> organização e acompanhamento das rotas de entrega da frota.",
-                "<b>Sobre a LifeBusinessSuit:</b> o <b>LoginHUB</b> (identidade central multi-tenant, JWT + Magic Link + 2FA) vira o login do sistema e o <b>Não Te Esquece</b> entra na parte financeira.",
+                "<b>Sobre os meus produtos:</b> o <b>LoginHUB</b> (identidade central multi-tenant, JWT + Magic Link + 2FA) vira o login do sistema e o <b>Não Te Esquece</b> entra na parte financeira.",
                 "<b>Liderança técnica:</b> arquitetura, escolha de stack e padrões de engenharia da empresa.",
             ],
             stack: "Vue.js · TypeScript · Node.js · PostgreSQL · Docker · LoginHUB · Não Te Esquece",
@@ -162,17 +162,17 @@ const pt = {
             "Fundei e lidero um marketplace e selo brasileiro de música eletrônica, cuidando de negócio e engenharia: DJs compram arquivos WAV com qualidade de club, pagam com <b>Pix</b> e baixam na hora, enquanto artistas recebem repasse direto e transparente.",
             "<b>Arquitetura edge-first (Cloudflare):</b> gestão de DNS e tráfego, WAF avançado e CDN para baixa latência global e mitigação de DDoS.",
             "<b>Back-end poliglota:</b> .NET Core para processamento crítico e regras de domínio complexas (DDD), Node.js para APIs leves e intensivas em I/O, Go para microsserviços de alta concorrência.",
-            "<b>LifeBusinessSuit (LBS):</b> a suíte que concentra o know-how da empresa — o LoginHUB (login central) e o Não Te Esquece, um único PWA com tarefas, notas, e-mail e dinheiro, entrando pelo mesmo login.",
+            "<b>Não Te Esquece:</b> o meu produto de produtividade e finanças — um único PWA com tarefas, notas, e-mail e dinheiro, assinatura por módulo e bot no Telegram, entrando pelo LoginHUB (login central).",
         ],
         stack: ".NET Core · Node.js · Go · React · Vue.js · Docker · Cloudflare (WAF, CDN, DNS) · SQL · Clean Architecture · DDD · APIs REST · Pix · Git",
     },
     projetos: [
         {
             destaque: true,
-            tipo: "Suíte · Node.js · PWA",
-            nome: "LifeBusinessSuit (LBS)",
-            texto: "Suíte de produtividade e finanças com login central: o <b>LoginHUB</b> (Identity Provider multi-tenant, JWT + Magic Link + 2FA) autentica o <b>Não Te Esquece</b> (tarefas, notas, e-mail e dinheiro) — um PWA instalável, com bot no Telegram. É a base do sistema que construo como CTO na Sul Alimentos.",
-            stack: "Node.js · TypeScript · Vue · React · Express · Drizzle ORM · PostgreSQL · Docker",
+            tipo: "App · Rust + Vue · PWA",
+            nome: "Não Te Esquece",
+            texto: "Produtividade e finanças num único PWA: tarefas, notas, e-mail e dinheiro, com assinatura por módulo e bot no Telegram. Entra pelo <b>LoginHUB</b> (Identity Provider multi-tenant, JWT + Magic Link + 2FA). É a base do sistema que construo como CTO na Sul Alimentos.",
+            stack: "Rust · Axum · Vue · TypeScript · PostgreSQL · Docker",
         },
         {
             tipo: "Full-stack · Marketplace",
@@ -206,7 +206,7 @@ const en = {
     arquivo: "Guilherme_Bonato_CV-US.pdf",
     titulo: "CTO & Solutions Architect",
     resumo:
-        "CTO at <b>Sul Alimentos</b>, where I am building the order management and delivery route tracking system on top of my own <b>LifeBusinessSuit</b> (LoginHUB + Não Te Esquece). 10 years building systems that survive their second year in production: back-end in <b>C# / .NET 8</b>, <b>Node.js</b>, <b>Go</b> and <b>Python</b>; front-end in <b>Vue</b>; <b>Clean Architecture, DDD, CQRS, SOLID</b>. Rare hybrid background in <b>network infrastructure and application security</b>.",
+        "CTO at <b>Sul Alimentos</b>, where I am building the order management and delivery route tracking system on top of my own products (<b>LoginHUB</b> + <b>Não Te Esquece</b>). 10 years building systems that survive their second year in production: back-end in <b>C# / .NET 8</b>, <b>Node.js</b>, <b>Go</b> and <b>Python</b>; front-end in <b>Vue</b>; <b>Clean Architecture, DDD, CQRS, SOLID</b>. Rare hybrid background in <b>network infrastructure and application security</b>.",
     local: "Porto Alegre / Canoas — RS, Brazil",
     rotulos: {
         stack: "Core stack",
@@ -247,7 +247,7 @@ const en = {
             itens: [
                 "<b>Order management:</b> building the system that carries an order from intake to delivery, in one place.",
                 "<b>Route tracking:</b> planning and following the fleet's delivery routes.",
-                "<b>On top of the LifeBusinessSuit:</b> <b>LoginHUB</b> (multi-tenant identity provider, JWT + Magic Link + 2FA) becomes the system's sign-in and <b>Não Te Esquece</b> covers the financial side.",
+                "<b>On top of my own products:</b> <b>LoginHUB</b> (multi-tenant identity provider, JWT + Magic Link + 2FA) becomes the system's sign-in and <b>Não Te Esquece</b> covers the financial side.",
                 "<b>Technical leadership:</b> architecture, stack choices and the company's engineering standards.",
             ],
             stack: "Vue.js · TypeScript · Node.js · PostgreSQL · Docker · LoginHUB · Não Te Esquece",
@@ -349,17 +349,17 @@ const en = {
             "Founded and lead a Brazilian electronic music marketplace and label, owning both business and engineering: DJs buy club-quality WAV files, pay with <b>Pix</b> and download instantly, while artists receive a direct, transparent payout.",
             "<b>Edge-first architecture (Cloudflare):</b> DNS and traffic management, advanced WAF and CDN for low global latency and DDoS mitigation.",
             "<b>Polyglot back-end:</b> .NET Core for critical processing and complex domain rules (DDD), Node.js for lightweight I/O-intensive APIs, Go for high-concurrency microservices.",
-            "<b>LifeBusinessSuit (LBS):</b> the suite holding the company's know-how — LoginHUB (central sign-in) and Não Te Esquece, a single PWA with tasks, notes, e-mail and money, behind the same sign-in.",
+            "<b>Não Te Esquece:</b> my productivity and finance product — a single PWA with tasks, notes, e-mail and money, per-module subscriptions and a Telegram bot, signing in through LoginHUB (central login).",
         ],
         stack: ".NET Core · Node.js · Go · React · Vue.js · Docker · Cloudflare (WAF, CDN, DNS) · SQL · Clean Architecture · DDD · REST APIs · Pix · Git",
     },
     projetos: [
         {
             destaque: true,
-            tipo: "Suite · Node.js · PWA",
-            nome: "LifeBusinessSuit (LBS)",
-            texto: "Productivity and finance suite with a central sign-in: <b>LoginHUB</b> (multi-tenant identity provider, JWT + Magic Link + 2FA) authenticates <b>Não Te Esquece</b> (tasks, notes, e-mail and money) — an installable PWA with a Telegram bot. It is the foundation of the system I am building as CTO at Sul Alimentos.",
-            stack: "Node.js · TypeScript · Vue · React · Express · Drizzle ORM · PostgreSQL · Docker",
+            tipo: "App · Rust + Vue · PWA",
+            nome: "Não Te Esquece",
+            texto: "Productivity and finance in a single PWA: tasks, notes, e-mail and money, with per-module subscriptions and a Telegram bot. Signs in through <b>LoginHUB</b> (multi-tenant identity provider, JWT + Magic Link + 2FA). It is the foundation of the system I am building as CTO at Sul Alimentos.",
+            stack: "Rust · Axum · Vue · TypeScript · PostgreSQL · Docker",
         },
         {
             tipo: "Full-stack · Marketplace",

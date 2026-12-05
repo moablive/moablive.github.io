@@ -7,7 +7,7 @@ const PROD_URL = "https://loginhub.astralwavelabel.com/login";
 
 /** Destaque do LoginHUB (27/10/2026): saiu da lista de apps da LBS — é um app
     próprio, o login central de tudo (a suíte, o OmegaShell, os clientes).
-    Mesmo formato dos destaques da LBS e do OmegaShell, em azul. No lugar de um
+    Mesmo formato dos destaques do Não Te Esquece e do OmegaShell, em azul. No lugar de um
     print, o fluxo de acesso em quatro passos e os apps que entram por ele. */
 const RECURSOS = ["lhF1", "lhF2", "lhF3", "lhF4"] as const;
 const FLUXO = [

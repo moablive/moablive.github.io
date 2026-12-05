@@ -72,7 +72,7 @@ Página única, sem `vue-router` — logo, nenhuma rota fantasma para o GitHub P
 │   ├── 404.html                #   página estática, não depende do bundle
 │   ├── cv/                     #   os PDFs do currículo (npm run cv) — o "Baixar PDF" aponta para eles
 │   ├── credenciais/            #   certificados e diplomas (diplomas só em cópia tarjada, sem RG/nascimento)
-│   ├── lbs/                    #   brasão da LifeBusinessSuit e ícones dos PWAs
+│   ├── lbs/                    #   ícones dos PWAs (Não Te Esquece, OmegaShell)
 │   ├── loginhub.svg            #   brasão do PWA do LoginHUB
 │   ├── astral-wave.png
 │   ├── robots.txt
@@ -90,7 +90,7 @@ Página única, sem `vue-router` — logo, nenhuma rota fantasma para o GitHub P
 `tecnologias` (05) · `lbs-feature` · `portfolio` (06) · `github-stats` (07) · `contato` (08) ·
 `visitas` (09) · `especialidades` (10)
 
-O menu lista nove delas — a LifeBusinessSuit (com o LoginHUB dentro, desde 19/10/2026), o contador
+O menu lista nove delas — o Não Te Esquece (com o LoginHUB em destaque próprio), o contador
 de visitas e as especialidades não entram na navegação, mas continuam na página.
 
 Nada do site depende de Dropbox: currículo, certificados e diplomas são servidos de `public/`.

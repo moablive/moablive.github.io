@@ -2,7 +2,7 @@
 const GITHUB_URL = "https://github.com/moablive/OmegaShell";
 
 /** Destaque do OmegaShell (27/10/2026): o gerenciador multi-IA para múltiplos
-    servidores. Mesmo formato do destaque da LBS, em roxo (a cor do app), com a
+    servidores. Mesmo formato do destaque do Não Te Esquece, em roxo (a cor do app), com a
     tela de Sessões ao lado — print feito com dados de exemplo, sem nada do
     servidor real. Cada item da lista é uma chave de tradução. */
 const RECURSOS = ["omegaF1", "omegaF2", "omegaF3", "omegaF4"] as const;
