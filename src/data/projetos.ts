@@ -18,10 +18,10 @@ export const projetos: Projeto[] = [
     },
     {
         id: "naoteesquece",
-        titulo: "NaoTeEsquece",
+        titulo: "Não Te Esquece",
         descKey: "projNaoTeEsquece",
         logo: "/lbs/naoteesquece.png",
-        logoAlt: "NaoTeEsquece",
+        logoAlt: "Não Te Esquece",
         stack: `${SK}vue,ts,tailwind,vite,rust,postgres,docker`,
         stackAlt: "Vue, TypeScript, Tailwind, Vite, Rust (axum), PostgreSQL, Docker",
         href: "https://github.com/moablive/NaoTeEsquece",

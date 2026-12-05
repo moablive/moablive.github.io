@@ -17,7 +17,7 @@ const FLUXO = [
     { icone: "fas fa-key", titulo: "lhFlow4", texto: "lhFlow4d" },
 ] as const;
 const APPS = [
-    { nome: "NaoTeEsquece", icone: "/lbs/naoteesquece.png" },
+    { nome: "Não Te Esquece", icone: "/lbs/naoteesquece.png" },
     { nome: "OmegaShell", icone: "/omegashell/icone.png" },
 ];
 const STACK = [

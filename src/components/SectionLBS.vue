@@ -12,7 +12,7 @@ const GITHUB_URL = "https://github.com/moablive/LifeBusinessSuit";
     reduzido para 96px em public/lbs/. O LoginHUB, o login central, saiu daqui em
     27/10/2026: é um app próprio e tem destaque só dele (SectionLoginHub). */
 const APPS: Array<{ id: string; nome: string; icone: string; prod?: string; repo?: string }> = [
-    { id: "nte", nome: "NaoTeEsquece", icone: "/lbs/naoteesquece.png", prod: "https://naoteesquece.astralwavelabel.com" },
+    { id: "nte", nome: "Não Te Esquece", repo: "NaoTeEsquece", icone: "/lbs/naoteesquece.png", prod: "https://naoteesquece.astralwavelabel.com" },
 ];
 
 const repoDe = (app: (typeof APPS)[number]) => `https://github.com/moablive/${app.repo ?? app.nome}`;

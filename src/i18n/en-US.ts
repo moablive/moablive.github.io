@@ -67,7 +67,7 @@ export default {
 
     // About
     aboutExperience:
-        "Since September 2026 I have been the <strong>CTO of Sul Alimentos</strong>, a meat distributor, where I am building the <strong>order management</strong> and <strong>delivery route tracking</strong> system. It is built on my own projects: <strong>LoginHUB</strong> handles sign-in and <strong>NaoTeEsquece</strong>, from the LifeBusinessSuit (LBS), covers the financial side. Before that, ten years as a software engineer in <strong>development and architecture of scalable solutions</strong>, applying <strong>SOLID</strong>, <strong>DDD</strong> and <strong>TDD</strong>.",
+        "Since September 2026 I have been the <strong>CTO of Sul Alimentos</strong>, a meat distributor, where I am building the <strong>order management</strong> and <strong>delivery route tracking</strong> system. It is built on my own projects: <strong>LoginHUB</strong> handles sign-in and <strong>Não Te Esquece</strong>, from the LifeBusinessSuit (LBS), covers the financial side. Before that, ten years as a software engineer in <strong>development and architecture of scalable solutions</strong>, applying <strong>SOLID</strong>, <strong>DDD</strong> and <strong>TDD</strong>.",
 
     // Especialidades
     specTitle: "Core Expertise",
@@ -355,7 +355,7 @@ export default {
     footerRights: "All rights reserved.",
         lbsFeatureTitle: "Node.js Highlight",
     lbsTitle: "LifeBusinessSuit",
-    lbsSubtitle: "LBS is the suite that holds much of my company's know-how: productivity and finance in a single ecosystem, built with Node.js, TypeScript and Rust. The NaoTeEsquece app (tasks, notes, e-mail and money, with per-module subscriptions) is its own PWA, installable on phone and desktop, and they all sign in through LoginHUB, the central login (highlighted right below).",
+    lbsSubtitle: "LBS is the suite that holds much of my company's know-how: productivity and finance in a single ecosystem, built with Node.js, TypeScript and Rust. The Não Te Esquece app (tasks, notes, e-mail and money, with per-module subscriptions) is its own PWA, installable on phone and desktop, and they all sign in through LoginHUB, the central login (highlighted right below).",
     lbsPwaLabel: "One PWA per app",
     lbsEnvLabel: "Node.js Ecosystem",
     lbsBtnGithub: "View LifeBusinessSuit on GitHub",

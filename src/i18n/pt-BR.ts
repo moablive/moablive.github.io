@@ -67,7 +67,7 @@ export default {
 
     // Sobre
     aboutExperience:
-        "Desde setembro de 2026 sou <strong>CTO da Sul Alimentos</strong>, casa de carnes onde estou construindo o sistema de <strong>controle de pedidos</strong> e de <strong>tráfego de rotas de entrega</strong>. O sistema nasce sobre projetos meus: o <strong>LoginHUB</strong> cuida do login e o <strong>NaoTeEsquece</strong>, da LifeBusinessSuit (LBS), entra na parte financeira. Antes disso, foram dez anos como engenheiro de software em <strong>desenvolvimento e arquitetura de soluções escaláveis</strong>, aplicando <strong>SOLID</strong>, <strong>DDD</strong> e <strong>TDD</strong>.",
+        "Desde setembro de 2026 sou <strong>CTO da Sul Alimentos</strong>, casa de carnes onde estou construindo o sistema de <strong>controle de pedidos</strong> e de <strong>tráfego de rotas de entrega</strong>. O sistema nasce sobre projetos meus: o <strong>LoginHUB</strong> cuida do login e o <strong>Não Te Esquece</strong>, da LifeBusinessSuit (LBS), entra na parte financeira. Antes disso, foram dez anos como engenheiro de software em <strong>desenvolvimento e arquitetura de soluções escaláveis</strong>, aplicando <strong>SOLID</strong>, <strong>DDD</strong> e <strong>TDD</strong>.",
 
     // Especialidades
     specTitle: "Especialidades",
@@ -355,7 +355,7 @@ export default {
     footerRights: "Todos os direitos reservados.",
         lbsFeatureTitle: "Destaque em Node.js",
     lbsTitle: "LifeBusinessSuit",
-    lbsSubtitle: "A LBS é a suíte que concentra boa parte do know-how da minha empresa: produtividade e finanças num ecossistema só, em Node.js, TypeScript e Rust. O app NaoTeEsquece (tarefas, notas, e-mail e dinheiro, com assinatura por módulo) é um PWA próprio, instalável no celular e no computador, e todos entram pelo LoginHUB, o login central (destaque logo abaixo).",
+    lbsSubtitle: "A LBS é a suíte que concentra boa parte do know-how da minha empresa: produtividade e finanças num ecossistema só, em Node.js, TypeScript e Rust. O app Não Te Esquece (tarefas, notas, e-mail e dinheiro, com assinatura por módulo) é um PWA próprio, instalável no celular e no computador, e todos entram pelo LoginHUB, o login central (destaque logo abaixo).",
     lbsPwaLabel: "Um PWA por app",
     lbsEnvLabel: "Ecossistema Node.js",
     lbsBtnGithub: "Ver LifeBusinessSuit no GitHub",
