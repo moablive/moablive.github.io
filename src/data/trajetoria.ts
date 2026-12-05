@@ -16,7 +16,7 @@ export const cargos: Cargo[] = [
         cargo: "CTO",
         empresa: "Sul Alimentos",
         duracaoKey: "expDurationSul",
-        tags: [{ i18n: "tagOrders" }, { i18n: "tagRoutes" }, "LoginHUB", "MoneyAPP"],
+        tags: [{ i18n: "tagOrders" }, { i18n: "tagRoutes" }, "LoginHUB", "NaoTeEsquece"],
         atual: true,
         cargoCompleto: "Chief Technology Officer (CTO)",
         modal: {
@@ -34,7 +34,7 @@ export const cargos: Cargo[] = [
                 { texto: "PostgreSQL", variante: "bg-secondary" },
                 { texto: "Docker", variante: "bg-secondary" },
                 { texto: "LoginHUB", variante: "bg-dark" },
-                { texto: "LBS_MoneyAPP", variante: "bg-dark" },
+                { texto: "NaoTeEsquece", variante: "bg-dark" },
             ],
         },
     },

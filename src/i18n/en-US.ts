@@ -10,7 +10,7 @@ export default {
     lhP2:
         "It manages multi-tenant authentication, permissions and security via JWT tokens and master keys, with single-use Magic Links for first access and password resets — the backbone of the application ecosystem.",
     lhP1: "A centralized <strong>Identity Provider (IdP)</strong>, organized as a monorepo: the Express API and the React SPA admin panel live in the same repository, sharing schema, services and HTTP client through internal packages.",
-    projMoneyApp: "Personal finance PWA. Dark-mode dashboard with transactions, accounts, subscriptions, investments and loans — plus a Telegram bot.",
+    projNaoTeEsquece: "Tasks, notes, e-mail and money in a single PWA, with per-module subscriptions and a Telegram bot that reminds you at the right time.",
     projLoginHub:
         "Multi-tenant Identity Provider in a monorepo: Express API and React SPA in the same repository, with Drizzle ORM over PostgreSQL, JWT, Magic Link and master keys.",
     projPortfolio:
@@ -67,13 +67,13 @@ export default {
 
     // About
     aboutExperience:
-        "Since September 2026 I have been the <strong>CTO of Sul Alimentos</strong>, a meat distributor, where I am building the <strong>order management</strong> and <strong>delivery route tracking</strong> system. It is built on my own projects: <strong>LoginHUB</strong> handles sign-in and <strong>MoneyAPP</strong>, from the LifeBusinessSuit (LBS), covers the financial side. Before that, ten years as a software engineer in <strong>development and architecture of scalable solutions</strong>, applying <strong>SOLID</strong>, <strong>DDD</strong> and <strong>TDD</strong>.",
+        "Since September 2026 I have been the <strong>CTO of Sul Alimentos</strong>, a meat distributor, where I am building the <strong>order management</strong> and <strong>delivery route tracking</strong> system. It is built on my own projects: <strong>LoginHUB</strong> handles sign-in and <strong>NaoTeEsquece</strong>, from the LifeBusinessSuit (LBS), covers the financial side. Before that, ten years as a software engineer in <strong>development and architecture of scalable solutions</strong>, applying <strong>SOLID</strong>, <strong>DDD</strong> and <strong>TDD</strong>.",
 
     // Especialidades
     specTitle: "Core Expertise",
     specSubtitle: "The technologies that define my work the most — from the Sul Alimentos system to the LifeBusinessSuit and the legacy systems I modernized.",
     specTs: "My everyday language, front and back: types end to end, from the database to the screen.",
-    specNode: "APIs, bots and the whole LifeBusinessSuit: LoginHUB, MoneyAPP and TodoAPP.",
+    specNode: "APIs, bots and the whole LifeBusinessSuit: LoginHUB and NaoTeEsquece.",
     specDotnet: ".NET 8 and microservices: modernizing legacy monoliths with Clean Architecture and DDD.",
     specPy: "AI applied to engineering, data analysis and everyday automation.",
     specLinux: "Linux servers in production: Docker, networking and the infrastructure that hosts everything I build.",
@@ -215,11 +215,11 @@ export default {
     arqPortB1: "<i class='fas fa-check-circle text-brand me-2' aria-hidden='true'></i><strong>Prerender:</strong> vite-ssg runs the SPA at build time and writes the final HTML; modals stay in the DOM with <em>v-show</em> instead of <em>v-if</em>, so their content is indexed even while closed.",
     arqPortB2: "<i class='fas fa-check-circle text-brand me-2' aria-hidden='true'></i><strong>Token-driven theming:</strong> Tailwind CSS 4 with colors as custom properties, redefined under the <em>.dark</em> class — switching themes reloads no stylesheet at all.",
     arqPortB3: "<i class='fas fa-check-circle text-brand me-2' aria-hidden='true'></i><strong>i18n checked at build:</strong> a script compares PT and EN, flags orphan keys and literal text left in components; a failure stops the deploy before it publishes.",
-    arqMoneyDesc:
-        "Personal finance PWA: a Vue SPA talking to a Rust API, with a Telegram bot as a second way in.",
-    arqMoneyB1: "<i class='fas fa-check-circle text-brand me-2' aria-hidden='true'></i><strong>Installable front-end:</strong> a PWA in Vue and TypeScript, built with Vite and styled with Tailwind — a dashboard meant for daily use on the phone.",
-    arqMoneyB2: "<i class='fas fa-check-circle text-brand me-2' aria-hidden='true'></i><strong>API and data:</strong> Rust API (axum + sqlx) over PostgreSQL covering transactions, accounts, subscriptions, investments and loans.",
-    arqMoneyB3: "<i class='fas fa-check-circle text-brand me-2' aria-hidden='true'></i><strong>Rust Telegram bot:</strong> quick entries by message, hitting the same API as the app; everything containerized with Docker.",
+    arqNteDesc:
+        "Modular PWA (tasks, notes, e-mail and money): a Vue SPA talking to a Rust API, with a Telegram bot as a second way in.",
+    arqNteB1: "<i class='fas fa-check-circle text-brand me-2' aria-hidden='true'></i><strong>Installable front-end:</strong> a PWA in Vue and TypeScript, built with Vite and styled with Tailwind — a dashboard meant for daily use on the phone.",
+    arqNteB2: "<i class='fas fa-check-circle text-brand me-2' aria-hidden='true'></i><strong>API and data:</strong> Rust API (axum + sqlx) over PostgreSQL covering tasks, notes, e-mail and all of finance (transactions, accounts, subscriptions, investments and loans).",
+    arqNteB3: "<i class='fas fa-check-circle text-brand me-2' aria-hidden='true'></i><strong>Rust Telegram bot:</strong> tasks, notes and quick entries by message, hitting the same API as the app; everything containerized with Docker.",
     arqAmbevDesc:
         "A .NET 8 sales system built on CQRS: writes and reads use different databases, kept in sync by Kafka events.",
     arqAmbevB1: "<i class='fas fa-check-circle text-brand me-2' aria-hidden='true'></i><strong>Clean Architecture and DDD:</strong> the domain is isolated from infrastructure, with business rules free of framework or database dependencies.",
@@ -309,7 +309,7 @@ export default {
     sulB1: "<i class='fas fa-check-circle text-primary me-2' aria-hidden='true'></i><strong>Order management:</strong> the whole path of an order, from intake to delivery, in a single system.",
     sulB2: "<i class='fas fa-check-circle text-primary me-2' aria-hidden='true'></i><strong>Route tracking:</strong> planning and following the delivery routes.",
     sulB3: "<i class='fas fa-check-circle text-primary me-2' aria-hidden='true'></i><strong>Sign-in through LoginHUB:</strong> the multi-tenant identity provider I built (JWT + Magic Link) becomes the system's login.",
-    sulB4: "<i class='fas fa-check-circle text-primary me-2' aria-hidden='true'></i><strong>Finance with MoneyAPP:</strong> the LBS_MoneyAPP core, from the LifeBusinessSuit, reused for the financial side.",
+    sulB4: "<i class='fas fa-check-circle text-primary me-2' aria-hidden='true'></i><strong>Finance with Não Te Esquece:</strong> the app's Money module, from the LifeBusinessSuit, reused for the financial side.",
     sulB5: "<i class='fas fa-check-circle text-primary me-2' aria-hidden='true'></i><strong>Technical leadership:</strong> architecture, stack choices and the company's engineering standards.",
 
     // Modal GotoBiz
@@ -355,7 +355,7 @@ export default {
     footerRights: "All rights reserved.",
         lbsFeatureTitle: "Node.js Highlight",
     lbsTitle: "LifeBusinessSuit",
-    lbsSubtitle: "LBS is the suite that holds much of my company's know-how: productivity and finance in a single ecosystem, built with Node.js, TypeScript and Rust. Each app — LBS_MoneyAPP and LBS_TodoAPP (which also holds the notes) — is its own PWA, installable on phone and desktop, and they all sign in through LoginHUB, the central login (highlighted right below).",
+    lbsSubtitle: "LBS is the suite that holds much of my company's know-how: productivity and finance in a single ecosystem, built with Node.js, TypeScript and Rust. The NaoTeEsquece app (tasks, notes, e-mail and money, with per-module subscriptions) is its own PWA, installable on phone and desktop, and they all sign in through LoginHUB, the central login (highlighted right below).",
     lbsPwaLabel: "One PWA per app",
     lbsEnvLabel: "Node.js Ecosystem",
     lbsBtnGithub: "View LifeBusinessSuit on GitHub",
