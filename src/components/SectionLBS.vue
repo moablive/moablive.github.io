@@ -1,21 +1,15 @@
 <script setup lang="ts">
 const GITHUB_URL = "https://github.com/moablive/NaoTeEsquece";
 
-/** Os apps da suíte, com o nome padronizado do repositório (`LBS_*`).
-    `prod` ausente = serviço sem frontend público, só o repositório.
+const APP_URL = "https://naoteesquece.astralwavelabel.com";
 
-    O LBS_NotifyAPP saiu em 19/09/2026: a central de notificação foi
-    descontinuada e o repositório, apagado. Cada app da suíte passou a entregar
-    Web Push por conta própria, então o link aqui viraria um 404.
-
-    Cada app é um PWA instalável; `icone` é o ícone 192px do manifest de produção,
-    reduzido para 96px em public/lbs/. O LoginHUB, o login central, saiu daqui em
-    27/10/2026: é um app próprio e tem destaque só dele (SectionLoginHub). */
-const APPS: Array<{ id: string; nome: string; icone: string; prod?: string; repo?: string }> = [
-    { id: "nte", nome: "Não Te Esquece", repo: "NaoTeEsquece", icone: "/lbs/naoteesquece.png", prod: "https://naoteesquece.astralwavelabel.com" },
-];
-
-const repoDe = (app: (typeof APPS)[number]) => `https://github.com/moablive/${app.repo ?? app.nome}`;
+/** Os quatro módulos do app: um único PWA, cada módulo assinado sozinho ou todos no plano completo. */
+const MODULOS = [
+    { icone: "fas fa-check-circle", chave: "lbsModTasks" },
+    { icone: "fas fa-sticky-note", chave: "lbsModNotes" },
+    { icone: "fas fa-envelope", chave: "lbsModMail" },
+    { icone: "fas fa-wallet", chave: "lbsModMoney" },
+] as const;
 </script>
 
 <template>
@@ -61,51 +55,35 @@ const repoDe = (app: (typeof APPS)[number]) => `https://github.com/moablive/${ap
                     </div>
                 </div>
 
-                <div class="flex flex-col gap-3 lg:col-span-5">
-                    <a
-                        :href="GITHUB_URL"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        class="rounded-full bg-white px-6 py-3.5 text-center text-sm font-semibold text-emerald-900 transition-transform hover:-translate-y-0.5"
-                    >
-                        {{ $t('lbsBtnGithub') }}
-                    </a>
-                    <!-- Um app por linha: em duas colunas o nome `LBS_*APP` nao
-                         cabe ao lado do botao de repositorio e era truncado. -->
-                    <div class="mt-2 flex flex-col gap-3">
-                        <div
-                            v-for="app in APPS"
-                            :key="app.id"
-                            class="flex items-center rounded-full border border-white/40 overflow-hidden transition-colors hover:border-white/60"
+                <div class="flex flex-col gap-5 lg:col-span-5">
+                    <p class="label-mono text-white/75">{{ $t("lbsModulesLabel") }}</p>
+                    <ul class="grid grid-cols-2 gap-3">
+                        <li
+                            v-for="m in MODULOS"
+                            :key="m.chave"
+                            class="flex items-center gap-3 rounded-2xl border border-white/25 bg-white/10 px-4 py-4 text-sm font-semibold"
                         >
-                            <a
-                                v-if="app.prod"
-                                :href="app.prod"
-                                target="_blank"
-                                rel="noopener noreferrer"
-                                class="flex-1 flex items-center gap-3 py-2 pr-4 pl-2 text-xs font-semibold text-white transition-colors hover:bg-white/12 border-r border-white/20 whitespace-nowrap"
-                            >
-                                <img :src="app.icone" alt="" class="h-8 w-8 shrink-0 rounded-[22%] bg-white/10 object-cover" width="32" height="32" loading="lazy" />
-                                <span class="flex-1">{{ app.nome }}</span>
-                                <i class="fas fa-external-link-alt text-white/60" aria-hidden="true"></i>
-                            </a>
-                            <!-- Sem frontend público: o nome vira rótulo, e só o repositório é link. -->
-                            <span
-                                v-else
-                                class="flex-1 flex items-center justify-center gap-2 px-4 py-3 text-xs font-semibold text-white/80 border-r border-white/20 whitespace-nowrap"
-                            >
-                                <i class="fas fa-server" aria-hidden="true"></i> {{ app.nome }}
-                            </span>
-                            <a
-                                :href="repoDe(app)"
-                                target="_blank"
-                                rel="noopener noreferrer"
-                                :title="$t('lbsBtnGithubTitle')"
-                                class="flex items-center justify-center px-4 py-3 text-xs font-semibold text-white transition-colors hover:bg-white/12 shrink-0"
-                            >
-                                <i class="fab fa-github me-1.5" aria-hidden="true"></i> {{ $t('lbsBtnGithubShort') }}
-                            </a>
-                        </div>
+                            <i :class="m.icone" class="w-5 text-center text-lg text-[#ffd23f]" aria-hidden="true"></i>
+                            {{ $t(m.chave) }}
+                        </li>
+                    </ul>
+                    <div class="flex flex-col gap-3 sm:flex-row lg:flex-col xl:flex-row">
+                        <a
+                            :href="APP_URL"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="flex-1 rounded-full bg-white px-6 py-3.5 text-center text-sm font-semibold text-emerald-900 transition-transform hover:-translate-y-0.5"
+                        >
+                            {{ $t("lbsBtnOpen") }}
+                        </a>
+                        <a
+                            :href="GITHUB_URL"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="flex-1 rounded-full border border-white/50 px-6 py-3.5 text-center text-sm font-semibold text-white transition-colors hover:bg-white/12"
+                        >
+                            <i class="fab fa-github me-1.5" aria-hidden="true"></i>{{ $t("lbsBtnGithub") }}
+                        </a>
                     </div>
                 </div>
             </div>
