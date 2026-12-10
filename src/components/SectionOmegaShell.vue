@@ -1,5 +1,7 @@
 <script setup lang="ts">
 const GITHUB_URL = "https://github.com/moablive/OmegaShell";
+/** App nativo do Mac (Tauri/Rust, universal): .dmg no release do GitHub. */
+const DMG_URL = "https://github.com/moablive/OmegaShell/releases/download/v0.1.0/omegashell-0.1.0-macos-universal.dmg";
 
 /** Destaque do OmegaShell (27/10/2026): o gerenciador multi-IA para múltiplos
     servidores. Mesmo formato do destaque do Não Te Esquece, em roxo (a cor do app), com a
@@ -9,7 +11,7 @@ const RECURSOS = ["omegaF1", "omegaF2", "omegaF3", "omegaF4"] as const;
 const STACK = [
     { i: "bash", t: "Bash" },
     { i: "linux", t: "Linux" },
-    { i: "nodejs", t: "Node.js" },
+    { i: "rust", t: "Rust" },
     { i: "ts", t: "TypeScript" },
     { i: "vue", t: "Vue.js" },
     { i: "nginx", t: "nginx" },
@@ -71,14 +73,24 @@ const STACK = [
                         />
                     </div>
 
-                    <a
-                        :href="GITHUB_URL"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        class="mt-8 inline-flex items-center gap-2 rounded-full bg-white px-6 py-3.5 text-sm font-semibold text-indigo-950 transition-transform hover:-translate-y-0.5"
-                    >
-                        <i class="fab fa-github" aria-hidden="true"></i> {{ $t("omegaBtnGithub") }}
-                    </a>
+                    <div class="mt-8 flex flex-wrap items-center gap-3">
+                        <a
+                            :href="DMG_URL"
+                            download
+                            class="inline-flex items-center gap-2 rounded-full bg-white px-6 py-3.5 text-sm font-semibold text-indigo-950 transition-transform hover:-translate-y-0.5"
+                        >
+                            <i class="fab fa-apple" aria-hidden="true"></i> {{ $t("omegaBtnDownload") }}
+                        </a>
+                        <a
+                            :href="GITHUB_URL"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="inline-flex items-center gap-2 rounded-full bg-white/15 px-6 py-3.5 text-sm font-semibold text-white ring-1 ring-white/30 transition-transform hover:-translate-y-0.5"
+                        >
+                            <i class="fab fa-github" aria-hidden="true"></i> {{ $t("omegaBtnGithub") }}
+                        </a>
+                    </div>
+                    <p class="mt-3 text-[12px] text-white/70">{{ $t("omegaDownloadNote") }}</p>
                 </div>
 
                 <!-- Telas do app: a de Sessões e, por cima, o painel do ⌥ Tab. -->

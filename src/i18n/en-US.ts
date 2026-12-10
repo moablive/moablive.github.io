@@ -381,6 +381,8 @@ export default {
     omegaEnvLabel: "Multi-AI · multi-server",
     omegaPwaLabel: "Installable PWA",
     omegaBtnGithub: "View OmegaShell on GitHub",
+    omegaBtnDownload: "Download for Mac (.dmg)",
+    omegaDownloadNote: "Native Rust (Tauri) app, universal: Intel and Apple Silicon. First launch: right-click > Open.",
     omegaShotSessoes: "OmegaShell Sessions screen: one block per server with Claude, Gemini and terminal sessions",
     omegaShotOptab: "Option+Tab panel with the tabs and terminal actions",
     // LoginHUB (27/10/2026): destaque próprio, fora da LBS.
