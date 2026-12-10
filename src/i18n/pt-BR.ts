@@ -382,7 +382,10 @@ export default {
     omegaPwaLabel: "PWA instalável",
     omegaBtnGithub: "Ver OmegaShell no GitHub",
     omegaBtnDownload: "Baixar para Mac (.dmg)",
-    omegaDownloadNote: "App nativo em Rust (Tauri), universal: Intel e Apple Silicon. No primeiro uso: botão direito > Abrir.",
+    omegaBtnDownloadWin: "Baixar para Windows (.exe)",
+    omegaDownloadNote: "App nativo em Rust (Tauri), Mac (Intel e Apple Silicon) e Windows 10/11. Sem certificado pago: no Mac, botão direito > Abrir; no Windows, \"Mais informações > Executar assim mesmo\".",
+    omegaOpenSource: "Projeto de código aberto, sob a licença",
+    omegaLicense: "MIT",
     omegaShotSessoes: "Tela de Sessões do OmegaShell: um bloco por servidor com as sessões de Claude, Gemini e terminal",
     omegaShotOptab: "Painel do Option+Tab com as abas e as ações do terminal",
     // LoginHUB (27/10/2026): destaque próprio.

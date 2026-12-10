@@ -382,7 +382,10 @@ export default {
     omegaPwaLabel: "Installable PWA",
     omegaBtnGithub: "View OmegaShell on GitHub",
     omegaBtnDownload: "Download for Mac (.dmg)",
-    omegaDownloadNote: "Native Rust (Tauri) app, universal: Intel and Apple Silicon. First launch: right-click > Open.",
+    omegaBtnDownloadWin: "Download for Windows (.exe)",
+    omegaDownloadNote: "Native Rust (Tauri) app for Mac (Intel and Apple Silicon) and Windows 10/11. No paid certificate: on Mac, right-click > Open; on Windows, \"More info > Run anyway\".",
+    omegaOpenSource: "Open-source project, under the",
+    omegaLicense: "MIT license",
     omegaShotSessoes: "OmegaShell Sessions screen: one block per server with Claude, Gemini and terminal sessions",
     omegaShotOptab: "Option+Tab panel with the tabs and terminal actions",
     // LoginHUB (27/10/2026): destaque próprio, fora da LBS.

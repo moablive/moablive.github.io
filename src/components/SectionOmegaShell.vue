@@ -1,6 +1,8 @@
 <script setup lang="ts">
 const GITHUB_URL = "https://github.com/moablive/OmegaShell";
 /** App nativo do Mac (Tauri/Rust, universal): .dmg no release do GitHub. */
+const EXE_URL = "https://github.com/moablive/OmegaShell/releases/download/v0.1.0/omegashell-0.1.0-windows-x64-setup.exe";
+const LICENSE_URL = "https://github.com/moablive/OmegaShell/blob/main/LICENSE";
 const DMG_URL = "https://github.com/moablive/OmegaShell/releases/download/v0.1.0/omegashell-0.1.0-macos-universal.dmg";
 
 /** Destaque do OmegaShell (27/10/2026): o gerenciador multi-IA para múltiplos
@@ -82,6 +84,13 @@ const STACK = [
                             <i class="fab fa-apple" aria-hidden="true"></i> {{ $t("omegaBtnDownload") }}
                         </a>
                         <a
+                            :href="EXE_URL"
+                            download
+                            class="inline-flex items-center gap-2 rounded-full bg-white px-6 py-3.5 text-sm font-semibold text-indigo-950 transition-transform hover:-translate-y-0.5"
+                        >
+                            <i class="fab fa-windows" aria-hidden="true"></i> {{ $t("omegaBtnDownloadWin") }}
+                        </a>
+                        <a
                             :href="GITHUB_URL"
                             target="_blank"
                             rel="noopener noreferrer"
@@ -91,6 +100,11 @@ const STACK = [
                         </a>
                     </div>
                     <p class="mt-3 text-[12px] text-white/70">{{ $t("omegaDownloadNote") }}</p>
+                    <p class="mt-2 text-[12px] text-white/80">
+                        <i class="fas fa-code-branch" aria-hidden="true"></i>
+                        {{ $t("omegaOpenSource") }}
+                        <a :href="LICENSE_URL" target="_blank" rel="noopener noreferrer" class="underline">{{ $t("omegaLicense") }}</a>
+                    </p>
                 </div>
 
                 <!-- Telas do app: a de Sessões e, por cima, o painel do ⌥ Tab. -->
