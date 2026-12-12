@@ -3,6 +3,11 @@ const GITHUB_URL = "https://github.com/moablive/NaoTeEsquece";
 
 const APP_URL = "https://naoteesquece.astralwavelabel.com";
 
+/** Instaladores do app de computador (Tauri, release desktop-v0.1.2 do repositório). */
+const RELEASE = "https://github.com/moablive/NaoTeEsquece/releases/download/desktop-v0.1.2";
+const DMG_URL = `${RELEASE}/naoteesquece-0.1.2-macos-universal.dmg`;
+const EXE_URL = `${RELEASE}/naoteesquece-0.1.2-windows-x64-setup.exe`;
+
 /** Os quatro módulos do app: um único PWA, cada módulo assinado sozinho ou todos no plano completo. */
 const MODULOS = [
     { icone: "fas fa-check-circle", chave: "lbsModTasks" },
@@ -67,6 +72,23 @@ const MODULOS = [
                             {{ $t(m.chave) }}
                         </li>
                     </ul>
+                    <div class="flex flex-col gap-2">
+                        <p class="label-mono text-white/75">{{ $t("lbsInstallLabel") }}</p>
+                        <div class="grid grid-cols-2 gap-3">
+                            <a :href="DMG_URL" download class="flex items-center gap-2 rounded-2xl border border-white/25 bg-white/10 px-4 py-3 text-sm font-semibold transition-colors hover:bg-white/20">
+                                <i class="fab fa-apple w-5 text-center text-lg" aria-hidden="true"></i> {{ $t("lbsInstMac") }}
+                            </a>
+                            <a :href="EXE_URL" download class="flex items-center gap-2 rounded-2xl border border-white/25 bg-white/10 px-4 py-3 text-sm font-semibold transition-colors hover:bg-white/20">
+                                <i class="fab fa-windows w-5 text-center text-lg" aria-hidden="true"></i> {{ $t("lbsInstWindows") }}
+                            </a>
+                            <a :href="APP_URL" target="_blank" rel="noopener noreferrer" class="flex items-center gap-2 rounded-2xl border border-white/25 bg-white/10 px-4 py-3 text-sm font-semibold transition-colors hover:bg-white/20">
+                                <i class="fab fa-android w-5 text-center text-lg" aria-hidden="true"></i> {{ $t("lbsInstAndroid") }}
+                            </a>
+                            <span class="flex items-center gap-2 rounded-2xl border border-dashed border-white/25 px-4 py-3 text-sm font-semibold text-white/65" aria-disabled="true">
+                                <i class="fab fa-apple w-5 text-center text-lg" aria-hidden="true"></i> {{ $t("lbsInstIos") }}
+                            </span>
+                        </div>
+                    </div>
                     <div class="flex flex-col gap-3 sm:flex-row lg:flex-col xl:flex-row">
                         <a
                             :href="APP_URL"
