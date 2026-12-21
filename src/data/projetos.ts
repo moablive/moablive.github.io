@@ -5,6 +5,21 @@ const SK = "https://skillicons.dev/icons?i=";
 
 export const projetos: Projeto[] = [
     {
+        // Sistema interno (repositório privado): o card abre o app, que pede login, e não o GitHub.
+        id: "escritorios3d",
+        titulo: "Escritórios 3D",
+        descKey: "projEscritorios",
+        logo: "/escritorios3d/icone.png",
+        logoAlt: "Escritórios 3D",
+        stack: `${SK}vue,ts,express,postgres,rust,docker,cloudflare`,
+        stackAlt: "Vue, TypeScript, Express, PostgreSQL, Rust (Tauri), Docker, Cloudflare",
+        href: "https://escritorios.astralwavelabel.com",
+        ctaKey: "escCta",
+        modalId: "modalArqEsc",
+        arq: { descKey: "arqEscDesc", itensKeys: ["arqEscB1", "arqEscB2", "arqEscB3"] },
+        cats: ["backend", "frontend"],
+    },
+    {
         id: "loginhub",
         titulo: "LoginHUB",
         descKey: "projLoginHub",

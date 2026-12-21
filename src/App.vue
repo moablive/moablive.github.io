@@ -14,6 +14,7 @@ import SectionEmpreitadas from "@/components/SectionEmpreitadas.vue";
 import SectionTecnologias from "@/components/SectionTecnologias.vue";
 import SectionLBS from "@/components/SectionLBS.vue";
 import SectionOmegaShell from "@/components/SectionOmegaShell.vue";
+import SectionEscritorios3D from "@/components/SectionEscritorios3D.vue";
 import SectionLoginHub from "@/components/SectionLoginHub.vue";
 import SectionPortfolio from "@/components/SectionPortfolio.vue";
 import SectionGithubStats from "@/components/SectionGithubStats.vue";
@@ -52,6 +53,7 @@ onBeforeUnmount(() => document.removeEventListener("keydown", aoTeclar));
         <SectionEmpreitadas />
         <SectionTecnologias />
         <SectionLBS />
+        <SectionEscritorios3D />
         <SectionLoginHub />
         <SectionOmegaShell />
         <SectionPortfolio />
